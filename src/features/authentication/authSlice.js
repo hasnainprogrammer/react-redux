@@ -12,7 +12,7 @@ const authenticationSlice = createSlice({
       state.loggedIn = true;
       state.username = action.payload;
     },
-    logout(state, action) {
+    logout(state) {
       state.loggedIn = false;
     },
   },
